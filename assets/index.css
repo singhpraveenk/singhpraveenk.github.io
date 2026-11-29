@@ -53,11 +53,11 @@
 /* blurb paragraphs: left-aligned for easier reading (name, subtitle and icons stay right-aligned) */
 #hero-heading,
 #hero-heading p {
-  text-align: left !important;
+  text-align: right !important;
 }
 
 #hero-heading .about-links.subtitle {
-  justify-content: flex-start !important;
+  justify-content: flex-end !important;
 }
 
 /* home map: dark-mode version (the page swaps it in when the colour scheme is dark) */
