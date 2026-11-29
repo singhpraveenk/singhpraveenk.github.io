@@ -49,9 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-86b5b2056efb86123ab8be3e90e6a77f.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-2a26ed2fd594c4e78a7e47f5f148e603.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-353b415eced2fdee0997b4b5f16e054a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-2a26ed2fd594c4e78a7e47f5f148e603.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-3e1f3b664792eb09606a97cbbe52a610.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-546f39b60aa4bc266f224dae185dd9b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-3e1f3b664792eb09606a97cbbe52a610.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/fontawesome6-6.7.2/all.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/fontawesome6-6.7.2/latex-fontsize.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/academicons-1.9.4/all.css" rel="stylesheet">
@@ -92,9 +92,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-author','listing-categories','listing-date',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-title','listing-author','listing-date','listing-venue',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description"],
+      searchColumns: ["listing-project","listing-website","listing-format","listing-execute","listing-engines","listing-language","listing-title-block-banner","listing-google-scholar","listing-appendix-cite-as","listing-title","listing-author","listing-date","listing-slug","listing-categories","listing-venue","listing-description","listing-citation","listing-links","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-image","listing-image-alt","listing-resources"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -483,23 +483,20 @@ window.Quarto = {
 
 
 
-<div class="quarto-listing quarto-listing-container-default" id="listing-listing">
+<div class="quarto-listing quarto-listing-container-custom" id="listing-listing">
+<!--
+  Publications list: Quarto's default listing layout with the journal
+  (the paper's `venue` field) shown under each title. Topic tags are left
+  off the list; they still appear on each paper's own page.
+-->
 <div class="list quarto-listing-default">
 <div class="quarto-post image-left" data-index="0" data-categories="QUVST05FVCUyQ0hpbWFsYXlhJTJDQWJzb3JwdGlvbiUyMCVDMyU4NW5nc3RyJUMzJUI2bSUyMGV4cG9uZW50JTJDUmFkaWF0aXZlJTIwZm9yY2luZw==" data-listing-date-sort="1760652000000" data-listing-file-modified-sort="1794352290000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="301">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../publications/2025_10_science_total_environment/index.html" class="no-external">Aerosol composition, transport, and radiative impact derived from ground-based and satellite remote sensing in the Central Himalaya</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('QUVST05FVA=='); return false;">AERONET</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('SGltYWxheWE='); return false;">Himalaya</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QWJzb3JwdGlvbiUyMCVDMyU4NW5nc3RyJUMzJUI2bSUyMGV4cG9uZW50'); return false;">Absorption Ångström exponent</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('UmFkaWF0aXZlJTIwZm9yY2luZw=='); return false;">Radiative forcing</div>
-
+<div class="listing-venue">
+<a href="../publications/2025_10_science_total_environment/index.html" class="no-external">Science of The Total Environment</a>
 </div>
 </div>
 <div class="metadata">
@@ -518,20 +515,8 @@ window.Quarto = {
 <h3 class="no-anchor listing-title">
 <a href="../publications/2025_06_physics_chemistry_earth/index.html" class="no-external">Climate change impact assessment on the river discharge of the upper Ganga Subbasin</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('SHlkcm9sb2dpY2FsJTIwbW9kZWxpbmc='); return false;">Hydrological modeling</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('U3RyZWFtJTIwZmxvdw=='); return false;">Stream flow</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Q2xpbWF0ZSUyMGNoYW5nZQ=='); return false;">Climate change</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('U1BIWSUyMG1vZGVs'); return false;">SPHY model</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Q01JUDY='); return false;">CMIP6</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('V2F0ZXIlMjByZXNvdXJjZSUyMG1hbmFnZW1lbnQ='); return false;">Water resource management</div>
-
+<div class="listing-venue">
+<a href="../publications/2025_06_physics_chemistry_earth/index.html" class="no-external">Physics and Chemistry of the Earth, Parts A/B/C</a>
 </div>
 </div>
 <div class="metadata">
@@ -550,16 +535,8 @@ Rajeev Ranjan, Ajanta Goswami, C.S.P. Ojha, Sanjay Jain, <strong>Praveen Kumar S
 <h3 class="no-anchor listing-title">
 <a href="../publications/2024_03_emerging_issues_environment_geography_earth_science_vol/index.html" class="no-external">Simulation of Meteorological Conditions Using a High-resolution Model Case Study: Chamoli Rock-Ice Avalanche Event (Uttarakhand, India)</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('SW5kaWFuJTIwSGltYWxheWE='); return false;">Indian Himalaya</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TWV0ZW9yb2xvZ3k='); return false;">Meteorology</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TmF0dXJhbCUyMGRpc2FzdGVy'); return false;">Natural disaster</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('V1JGJTIwbW9kZWw='); return false;">WRF model</div>
-
+<div class="listing-venue">
+<a href="../publications/2024_03_emerging_issues_environment_geography_earth_science_vol/index.html" class="no-external">Emerging Issues in Environment, Geography and Earth Science Vol. 9</a>
 </div>
 </div>
 <div class="metadata">
@@ -578,24 +555,8 @@ Piyush Srivastava, Prabhakar Namdev, <strong>Praveen Kumar Singh</strong>
 <h3 class="no-anchor listing-title">
 <a href="../publications/2023_03_weather/index.html" class="no-external">Insights from the first winter weather observations near Mount Everest’s summit</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('SGltYWxheWE='); return false;">Himalaya</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TW91bnQlMjBFdmVyZXN0'); return false;">Mount Everest</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('V2ludGVyJTIwY2xpbWF0ZQ=='); return false;">Winter climate</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('SGlnaC1hbHRpdHVkZSUyMG1ldGVvcm9sb2d5'); return false;">High-altitude meteorology</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QXV0b21hdGljJTIwd2VhdGhlciUyMHN0YXRpb25z'); return false;">Automatic weather stations</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('V2luZCUyMGNoaWxs'); return false;">Wind chill</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('RmFjaWFsJTIwZnJvc3RiaXRlJTIwdGltZQ=='); return false;">Facial frostbite time</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Q29sZCUyMHN0cmVzcw=='); return false;">Cold stress</div>
-
+<div class="listing-venue">
+<a href="../publications/2023_03_weather/index.html" class="no-external">Weather</a>
 </div>
 </div>
 <div class="metadata">
@@ -614,22 +575,8 @@ Tenzing Chogyal Sherpa, Tom Matthews, L. Baker Perry, Amrit Thapa, <strong>Prave
 <h3 class="no-anchor listing-title">
 <a href="../publications/2023_02_international_journal_environmental_research/index.html" class="no-external">Decadal Changes in Atmospheric Methane Emissions in the Eastern Himalayan Region: Source Apportionment and Impact Assessment</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('Q0FNUw=='); return false;">CAMS</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Q01JUDU='); return false;">CMIP5</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Q2xpbWF0ZSUyMENoYW5nZQ=='); return false;">Climate Change</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('RURHQVI='); return false;">EDGAR</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('RVJBLTU='); return false;">ERA-5</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('RW1pc3Npb24lMjBzb3VyY2Vz'); return false;">Emission sources</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TWV0aGFuZQ=='); return false;">Methane</div>
-
+<div class="listing-venue">
+<a href="../publications/2023_02_international_journal_environmental_research/index.html" class="no-external">International Journal of Environmental Research</a>
 </div>
 </div>
 <div class="metadata">
@@ -648,20 +595,8 @@ Arshini Saikia, Binita Pathak, <strong>Praveen Kumar Singh</strong>, Pradip K Bh
 <h3 class="no-anchor listing-title">
 <a href="../publications/2023_02_science_total_environment/index.html" class="no-external">Variability of ambient black carbon concentration in the Central Himalaya and its assessment over the Hindu Kush Himalayan region</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('QWV0aGFsb21ldGVy'); return false;">Aethalometer</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QmlvbWFzcyUyMGJ1cm5pbmc='); return false;">Biomass burning</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Q29uY2VudHJhdGlvbiUyMHdlaWdodGVkJTIwdHJhamVjdG9yeQ=='); return false;">Concentration weighted trajectory</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('RnJlcXVlbmN5JTIwYW5hbHlzaXM='); return false;">Frequency analysis</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TG9uZy1yYW5nZSUyMHRyYW5zcG9ydA=='); return false;">Long-range transport</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('U291cmNlJTIwYXBwb3J0aW9ubWVudA=='); return false;">Source apportionment</div>
-
+<div class="listing-venue">
+<a href="../publications/2023_02_science_total_environment/index.html" class="no-external">Science of The Total Environment</a>
 </div>
 </div>
 <div class="metadata">
@@ -680,18 +615,8 @@ Arshini Saikia, Binita Pathak, <strong>Praveen Kumar Singh</strong>, Pradip K Bh
 <h3 class="no-anchor listing-title">
 <a href="../publications/2022_03_aerosol_air_quality_research/index.html" class="no-external">Learnings from COVID-19 Forced Lockdown on Regional Air Quality and Mitigation Potential for South Asia</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('Q09WSUQtMTk='); return false;">COVID-19</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('UmVnaW9uYWwlMjBhaXIlMjBxdWFsaXR5'); return false;">Regional air quality</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Rm9yZXN0JTIwZmlyZQ=='); return false;">Forest fire</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('U2F0ZWxsaXRlJTIwZGF0YQ=='); return false;">Satellite data</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TWl0aWdhdGlvbg=='); return false;">Mitigation</div>
-
+<div class="listing-venue">
+<a href="../publications/2022_03_aerosol_air_quality_research/index.html" class="no-external">Aerosol and Air Quality Research</a>
 </div>
 </div>
 <div class="metadata">
@@ -710,16 +635,8 @@ Abhishek Upadhyay, Parth Sarathi Mahapatra, <strong>Praveen Kumar Singh</strong>
 <h3 class="no-anchor listing-title">
 <a href="../publications/2022_02_atmosphere/index.html" class="no-external">7 February Chamoli (Uttarakhand, India) Rock-Ice Avalanche Disaster: Model-Simulated Prevailing Meteorological Conditions</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('SW5kaWFuJTIwaGltYWxheWE='); return false;">Indian himalaya</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TWV0ZW9yb2xvZ3k='); return false;">Meteorology</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TmF0dXJhbCUyMGRpc2FzdGVy'); return false;">Natural disaster</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('V3JmJTIwbW9kZWw='); return false;">Wrf model</div>
-
+<div class="listing-venue">
+<a href="../publications/2022_02_atmosphere/index.html" class="no-external">Atmosphere</a>
 </div>
 </div>
 <div class="metadata">
@@ -738,20 +655,8 @@ Piyush Srivastava, Prabhakar Namdev, <strong>Praveen Kumar Singh</strong>
 <h3 class="no-anchor listing-title">
 <a href="../publications/2022_02_npj_climate_atmospheric_science/index.html" class="no-external">Mt. Everest’s highest glacier is a sentinel for accelerating ice loss</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('U291dGglMjBDb2wlMjBHbGFjaWVy'); return false;">South Col Glacier</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('SWNlJTIwY29yZQ=='); return false;">Ice core</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QXV0b21hdGljJTIwd2VhdGhlciUyMHN0YXRpb25z'); return false;">Automatic weather stations</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('R2xhY2llciUyMG1hc3MlMjBiYWxhbmNl'); return false;">Glacier mass balance</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('U3VibGltYXRpb24='); return false;">Sublimation</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('SGltYWxheWE='); return false;">Himalaya</div>
-
+<div class="listing-venue">
+<a href="../publications/2022_02_npj_climate_atmospheric_science/index.html" class="no-external">npj Climate and Atmospheric Science</a>
 </div>
 </div>
 <div class="metadata">
@@ -770,20 +675,8 @@ Mariusz Potocki, Paul Andrew Mayewski, Tom Matthews, L. Baker Perry, Margit Schw
 <h3 class="no-anchor listing-title">
 <a href="../publications/2021_04_environmental_pollution/index.html" class="no-external">Black carbon concentration in the central Himalayas: Impact on glacier melt and potential source contribution</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('SGluZHUlMjBLdXNoJTIwSGltYWxheWE='); return false;">Hindu Kush Himalaya</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('WWFsYSUyMGdsYWNpZXI='); return false;">Yala glacier</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('V1JGLUNIRU0lMjBzaW11bGF0aW9ucw=='); return false;">WRF-CHEM simulations</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('U05JQ0FS'); return false;">SNICAR</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('U291cmNlJTIwc3R1ZGllcw=='); return false;">Source studies</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QmxhY2slMjBjYXJib24='); return false;">Black carbon</div>
-
+<div class="listing-venue">
+<a href="../publications/2021_04_environmental_pollution/index.html" class="no-external">Environmental Pollution</a>
 </div>
 </div>
 <div class="metadata">
@@ -797,25 +690,13 @@ Chaman Gul, Parth Sarathi Mahapatra, Shichang Kang, <strong>Praveen Kumar Singh<
 </a>
 </div>
 </div>
-<div class="quarto-post image-left" data-index="10" data-categories="Q2xpbWF0ZSUyMGNoYW5nZSUyQ0dsYWNpZXIlMkNIZWF2eSUyMG1ldGFscyUyQ0h1bWFuJTIwaW1wYWN0cyUyQ010LiUyMEV2ZXJlc3QlMkNQb2xsdXRpb24=" data-listing-date-sort="1609455600000" data-listing-file-modified-sort="1794344358000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="212">
+<div class="quarto-post image-left" data-index="10" data-categories="Q2xpbWF0ZSUyMGNoYW5nZSUyQ0dsYWNpZXIlMkNIZWF2eSUyMG1ldGFscyUyQ0h1bWFuJTIwaW1wYWN0cyUyQ010LiUyMEV2ZXJlc3QlMkNQb2xsdXRpb24=" data-listing-date-sort="1609455600000" data-listing-file-modified-sort="1795969822000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="212">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../publications/2021_01_science_total_environment/index.html" class="no-external">A case study using 2019 pre-monsoon snow and stream chemistry in the Khumbu region, Nepal</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('Q2xpbWF0ZSUyMGNoYW5nZQ=='); return false;">Climate change</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('R2xhY2llcg=='); return false;">Glacier</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('SGVhdnklMjBtZXRhbHM='); return false;">Heavy metals</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('SHVtYW4lMjBpbXBhY3Rz'); return false;">Human impacts</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TXQuJTIwRXZlcmVzdA=='); return false;">Mt. Everest</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('UG9sbHV0aW9u'); return false;">Pollution</div>
-
+<div class="listing-venue">
+<a href="../publications/2021_01_science_total_environment/index.html" class="no-external">Science of The Total Environment</a>
 </div>
 </div>
 <div class="metadata">
@@ -834,18 +715,8 @@ Heather M. Clifford, Mariusz Potocki, Inka Koch, Tenzing Sherpa, Mike Handley, E
 <h3 class="no-anchor listing-title">
 <a href="../publications/2018_08_journal_climate_change/index.html" class="no-external">Methane Emission and Its Variability in Different Land-uses of Semi-arid Region, Rajasthan</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('R3JlZW5ob3VzZSUyMGdhc2Vz'); return false;">Greenhouse gases</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TGFuZCUyMHVzZQ=='); return false;">Land use</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TWV0aGFuZQ=='); return false;">Methane</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('U2FtYmhhciUyMGxha2U='); return false;">Sambhar lake</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('U2VtaS1hcmlkJTIwcmVnaW9u'); return false;">Semi-arid region</div>
-
+<div class="listing-venue">
+<a href="../publications/2018_08_journal_climate_change/index.html" class="no-external">Journal of Climate Change</a>
 </div>
 </div>
 <div class="metadata">

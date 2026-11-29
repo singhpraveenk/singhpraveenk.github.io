@@ -12,3 +12,20 @@
   line-height: 1.3;
   margin-bottom: 0.25rem;
 }
+/* Journal (venue) under each title: quieter, italic, like a reference line */
+.quarto-listing-default .listing-venue {
+  font-style: italic;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  margin-top: 0.15rem;
+  margin-bottom: 1rem;
+}
+
+.quarto-listing-default .listing-venue a {
+  color: #4A6670 !important;
+  text-decoration: none;
+}
+
+body.quarto-dark .quarto-listing-default .listing-venue a {
+  color: #B7C7CB !important;
+}
