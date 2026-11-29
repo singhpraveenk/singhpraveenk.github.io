@@ -27,6 +27,10 @@ footer.footer .pks-footer a:hover, footer.footer .pks-footer a:focus-visible{ co
 .pks-footer-contact a{ overflow-wrap:anywhere; }
 .pks-footer-name{ font-family:"Petrona","tiro devanagari hindi",serif; font-size:1.55rem; font-weight:500; letter-spacing:.01em; color:var(--pks-ft-text)!important; }
 footer.footer .pks-footer-name:hover{ text-decoration:none!important; color:var(--pks-ft-head)!important; }
+/* logo mark in front of the name (light/dark versions swap with the colour mode) */
+.pks-footer-name{ display:inline-flex; align-items:center; gap:.6rem; white-space:nowrap; }
+@media (max-width: 575.98px){ .pks-footer-name{ white-space:normal; } }
+.pks-footer-logo{ height:2.1rem; width:auto; flex:0 0 auto; }
 .pks-footer-tag{ color:var(--pks-ft-muted); margin:.6rem 0 1.25rem; max-width:34ch; }
 
 /* Social icons: same square glyphs and colour as the home-page icons (raspberry in light, pink in dark) */
@@ -48,7 +52,7 @@ footer.footer .pks-footer-social a:hover, footer.footer .pks-footer-social a:foc
 .pks-footer-legal{ display:flex; flex-wrap:wrap; gap:.4rem 1.4rem; margin:0; padding:0; list-style:none; }
 footer.footer .pks-footer-legal a{ color:var(--pks-ft-muted); }
 
-@media (max-width: 991.98px){ .pks-footer-grid{ grid-template-columns:repeat(3,minmax(0,1fr)); column-gap:2rem; } .pks-footer-brand{ grid-column:1 / -1; } .pks-footer-contact{ justify-self:stretch; max-width:none; } }
+@media (max-width: 1199.98px){ .pks-footer-grid{ grid-template-columns:repeat(3,minmax(0,1fr)); column-gap:2rem; } .pks-footer-brand{ grid-column:1 / -1; } .pks-footer-contact{ justify-self:stretch; max-width:none; } }
 @media (max-width: 575.98px){ .pks-footer{ padding:2.5rem 1.25rem 0; } .pks-footer-col{ min-width:0; } .pks-footer-grid{ grid-template-columns:1fr 1fr; gap:2rem 1.25rem; }
   .pks-footer-contact{ grid-column:1 / -1; } .pks-footer-bottom{ flex-direction:column; align-items:flex-start; } }
 
