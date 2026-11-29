@@ -59,3 +59,12 @@ footer.footer .pks-footer-legal a{ color:var(--pks-ft-muted); }
 
 footer.footer .pks-footer i{ color:inherit!important; }
 footer.footer .pks-footer-social a i{ color:inherit!important; }
+
+/* Phones: centre the whole footer */
+@media (max-width: 575.98px){
+  .pks-footer, .pks-footer-col, .pks-footer-contact, .pks-footer-tag{ text-align:center; }
+  .pks-footer-brand{ display:flex; flex-direction:column; align-items:center; }
+  .pks-footer-tag{ margin-left:auto; margin-right:auto; }
+  .pks-footer-social, .pks-footer-legal{ justify-content:center; }
+  .pks-footer-bottom{ align-items:center; }
+}

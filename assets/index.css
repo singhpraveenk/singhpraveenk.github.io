@@ -47,7 +47,7 @@
 
 /* image */
 .about-image {
-  margin-top: -2em;
+  margin-top: -5em;
   padding: 0 2em 0em 0;
 }
 
@@ -132,9 +132,18 @@ body.quarto-dark .about-image {
       padding: 0 0 0 0em !important;
     }
 
-    /* Learn More About Me follows the left-aligned blurb */
+    /* phones: centre the introduction, the link and the map caption */
+    #hero-heading,
+    #hero-heading p {
+      text-align: center !important;
+    }
+
     #hero-heading .about-links.subtitle {
       justify-content: center !important;
+    }
+
+    .hero-map-caption {
+      text-align: center;
     }
 
     /* keep the map (now inside its figure) in the image's place */
