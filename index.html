@@ -506,7 +506,6 @@ cookieconsent.run({
 </div>
       <div class="about-contents"><div id="hero-heading">
 <p>I am dedicated to understanding the complex and rapidly evolving interactions between air quality, climate change, and cryospheric processes across the Hindu Kush Himalayan region.</p>
-<p>The map shows how much each part of the region has warmed over the past three decades, from ERA5 reanalysis (<a href="./research/climate_modeling/index.html#warming-map">how the map was made</a>).</p>
 <p>I welcome enquiries about research collaborations, invited talks and media interviews: email me at <a href="mailto:praveenglaciology@gmail.com">praveenglaciology@gmail.com</a>.</p>
 <p><a href="./about/index.html" class="about-links subtitle">Learn more about me →</a></p>
 </div></div>
@@ -522,6 +521,25 @@ cookieconsent.run({
 
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
+<!-- Home page: small caption under the warming map.
+     Quarto's "solana" about template has no image caption, so this wraps the
+     map in a <figure> and adds one. Edit the sentence here when the map's
+     period changes (e.g. to 80 years). -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var img = document.querySelector(".quarto-about-solana .about-image");
+  if (!img || img.closest("figure")) return;
+  var fig = document.createElement("figure");
+  fig.className = "hero-map";
+  img.replaceWith(fig);
+  fig.appendChild(img);
+  var cap = document.createElement("figcaption");
+  cap.className = "hero-map-caption";
+  cap.innerHTML = 'The map shows how much each part of the region has warmed over the past three decades, ' +
+    'from ERA5 reanalysis (<a href="research/climate_modeling/index.html#warming-map">how the map was made</a>).';
+  fig.appendChild(cap);
+});
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right

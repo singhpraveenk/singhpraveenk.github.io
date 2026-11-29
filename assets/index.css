@@ -28,7 +28,7 @@
 .about-entity .about-links {
   justify-content: flex-end !important;
   column-gap: 0em !important;
-  font-size: 1.2em !important;
+  font-size: 1em !important;
 }
 
 /* social links: individual links */
@@ -78,6 +78,33 @@ body.quarto-dark .about-image {
   box-sizing: border-box;
 }
 
+/* home map + its small caption (figure is added by includes/home-map-caption.html);
+   the figure takes the map's width (image-width in index.qmd) so the caption wraps to it */
+.hero-map {
+  flex: 0 0 auto;
+  width: 32em;
+  max-width: 100%;
+  margin: 0;
+}
+
+.hero-map .about-image {
+  width: 100% !important;
+  padding: 0 !important;
+}
+
+.hero-map-caption {
+  font-size: 0.6rem;
+  line-height: 1.45;
+  color: var(--bs-secondary-color);
+  text-align: justify;
+  padding: 0.5rem 0.25rem 0;
+}
+
+.hero-map-caption a {
+  color: inherit;
+  text-decoration: underline;
+}
+
 /* mobile query up for screens up to ~992px wide */
 @media screen and (max-width: 991.98px) {
     /* move text up & center */
@@ -107,6 +134,12 @@ body.quarto-dark .about-image {
     /* Learn More About Me follows the left-aligned blurb */
     #hero-heading .about-links.subtitle {
       justify-content: flex-start !important;
+    }
+
+    /* keep the map (now inside its figure) in the image's place */
+    .hero-map {
+      order: 1 !important;
+      margin: 0 auto;
     }
 
     /* move image up, adjust padding */
