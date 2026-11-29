@@ -16,7 +16,7 @@ footer.footer .nav-footer-left, footer.footer .nav-footer-right{ display:none!im
 footer.footer .nav-footer-center{ display:block!important; width:100%; text-align:left!important; padding:0!important; margin:0!important; flex-basis:auto!important; }
 footer.footer .nav-footer-center > .cookie-consent-footer{ text-align:center; padding:0 0 1rem; }
 
-.pks-footer{ max-width:none; margin:0; padding:3.25rem 1.75rem 0; font-size:.95rem; line-height:1.6; }
+.pks-footer{ max-width:none; margin:0; padding:2.75rem 1.75rem 0; font-size:.82rem; line-height:1.6; }
 footer.footer .pks-footer a{ color:var(--pks-ft-text); text-decoration:none; transition:color .15s ease; }
 footer.footer .pks-footer a:hover, footer.footer .pks-footer a:focus-visible{ color:var(--pks-ft-accent); text-decoration:underline; text-underline-offset:3px; }
 .pks-footer a:focus-visible{ outline:2px solid var(--pks-ft-accent); outline-offset:3px; border-radius:3px; }
@@ -25,12 +25,13 @@ footer.footer .pks-footer a:hover, footer.footer .pks-footer a:focus-visible{ co
 .pks-footer-col{ min-width:8.5rem; }
 .pks-footer-contact{ justify-self:end; max-width:24rem; }
 .pks-footer-contact a{ overflow-wrap:anywhere; }
-.pks-footer-name{ font-family:"Petrona","tiro devanagari hindi",serif; font-size:1.55rem; font-weight:500; letter-spacing:.01em; color:var(--pks-ft-text)!important; }
+.pks-footer-name{ font-family:"Petrona","tiro devanagari hindi",serif; font-size:1.25rem; font-weight:500; letter-spacing:.01em; color:var(--pks-ft-text)!important; }
 footer.footer .pks-footer-name:hover{ text-decoration:none!important; color:var(--pks-ft-head)!important; }
 /* logo mark in front of the name (light/dark versions swap with the colour mode) */
 .pks-footer-name{ display:inline-flex; align-items:center; gap:.6rem; white-space:nowrap; }
 @media (max-width: 575.98px){ .pks-footer-name{ white-space:normal; } }
-.pks-footer-logo{ height:2.1rem; width:auto; flex:0 0 auto; }
+.pks-footer-logo{ height:2.6rem; width:auto; flex:0 0 auto; }
+.pks-footer-brand .pks-footer-social{ margin-top:0; }
 .pks-footer-tag{ color:var(--pks-ft-muted); margin:.6rem 0 1.25rem; max-width:34ch; }
 
 /* Social icons: same square glyphs and colour as the home-page icons (raspberry in light, pink in dark) */
@@ -38,16 +39,16 @@ footer.footer .pks-footer-name:hover{ text-decoration:none!important; color:var(
 .pks-footer-social a{ display:inline-flex; align-items:center; justify-content:center; line-height:1;
   color:var(--pks-ft-accent)!important; transition:opacity .15s ease, transform .15s ease; }
 footer.footer .pks-footer-social a:hover, footer.footer .pks-footer-social a:focus-visible{ color:var(--pks-ft-accent)!important; opacity:.75; transform:translateY(-1px); text-decoration:none; }
-.pks-footer-social .ai, .pks-footer-social .fa-brands, .pks-footer-social .fa-solid, .pks-footer-social .bi{ font-size:1.2rem; line-height:1; }
+.pks-footer-social .ai, .pks-footer-social .fa-brands, .pks-footer-social .fa-solid, .pks-footer-social .bi{ font-size:1.1rem; line-height:1; }
 
-.pks-footer-col h2{ font-family:"Red Hat Text","tiro devanagari hindi",sans-serif; font-size:.78rem; font-weight:600; letter-spacing:.14em;
+.pks-footer-col h2{ font-family:"Red Hat Text","tiro devanagari hindi",sans-serif; font-size:.7rem; font-weight:600; letter-spacing:.14em;
   text-transform:uppercase; color:var(--pks-ft-head); margin:.35rem 0 1rem; border:0; padding:0; }
 .pks-footer-col ul{ list-style:none; margin:0; padding:0; }
 .pks-footer-col li{ margin:0 0 .55rem; }
 .pks-footer-col address{ font-style:normal; color:var(--pks-ft-muted); margin:0 0 .75rem; }
 
 .pks-footer-bottom{ display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:.75rem 1.5rem;
-  margin-top:2.75rem; padding:1.25rem 0 1.5rem; border-top:1px solid var(--pks-ft-line); font-size:.85rem; color:var(--pks-ft-muted); }
+  margin-top:2.75rem; padding:1.25rem 0 1.5rem; border-top:1px solid var(--pks-ft-line); font-size:.75rem; color:var(--pks-ft-muted); }
 .pks-footer-bottom p{ margin:0!important; }
 .pks-footer-legal{ display:flex; flex-wrap:wrap; gap:.4rem 1.4rem; margin:0; padding:0; list-style:none; }
 footer.footer .pks-footer-legal a{ color:var(--pks-ft-muted); }

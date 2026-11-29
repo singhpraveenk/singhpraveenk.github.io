@@ -29,7 +29,7 @@
 .about-entity .about-links {
   justify-content: flex-end !important;
   column-gap: 0em !important;
-  font-size: 1.2em !important;
+  font-size: 1.4em !important;
 }
 
 /* social links: individual links */
@@ -134,7 +134,7 @@ body.quarto-dark .about-image {
 
     /* Learn More About Me follows the left-aligned blurb */
     #hero-heading .about-links.subtitle {
-      justify-content: flex-start !important;
+      justify-content: center !important;
     }
 
     /* keep the map (now inside its figure) in the image's place */
