@@ -1,19 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <circle cx="32" cy="32" r="31" fill="#0B3C49"/>
-  <circle cx="32" cy="32" r="30" fill="none" stroke="#D4B483" stroke-width="2"/>
-  <!-- cycle arrows (from the emblem's circular arrows) -->
-  <g fill="none" stroke="#F9F7F2" stroke-width="3.2" stroke-linecap="round">
-    <path d="M12.4 21.5 A 23 23 0 0 1 46.5 13.6"/>
-    <path d="M51.6 42.5 A 23 23 0 0 1 17.5 50.4"/>
-  </g>
-  <path d="M51.5 15.2 L44.1 10.6 L43.6 18.9 Z" fill="#F9F7F2"/>
-  <path d="M12.5 48.8 L19.9 53.4 L20.4 45.1 Z" fill="#F9F7F2"/>
-  <!-- sun -->
-  <circle cx="44.5" cy="24" r="3.6" fill="#D4B483"/>
-  <!-- mountains -->
-  <path d="M12 43 L25 23 L31.5 32 L37 25 L52 43 Z" fill="#5D8792"/>
-  <path d="M25 23 L21.2 28.8 L24 27.6 L26 29.6 L28.3 27.6 Z" fill="#F9F7F2"/>
-  <path d="M37 25 L34 29 L36.2 28.2 L37.8 29.8 L39.8 28.4 Z" fill="#F9F7F2"/>
-  <!-- river -->
-  <path d="M16 46.5 C 24 43.5, 30 49.5, 38 46 S 47 44, 50 45.5" fill="none" stroke="#8FCADB" stroke-width="3.2" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -5 64 64" role="img" aria-label="Praveen Kumar Singh">
+  <!-- Ridge & particle: a Himalayan ridge drawn as a cool-to-warm gradient (warming),
+       with a black carbon particle above the summit. -->
+  <defs>
+    <linearGradient id="ridge" x1="5" y1="0" x2="59" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2c6fb0"/><stop offset=".4" stop-color="#5f9ccf"/><stop offset=".55" stop-color="#e9a23b"/><stop offset=".78" stop-color="#e85a2c"/><stop offset="1" stop-color="#9d1820"/>
+    </linearGradient>
+  </defs>
+  <style>.soot{fill:#0B3C49}@media (prefers-color-scheme: dark){.soot{fill:#EDE7DA}}</style>
+  <path d="M5 50 L22 24 L31 36 L42 16 L59 50" fill="none" stroke="url(#ridge)" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="42" cy="4.6" r="4.3" class="soot"/>
 </svg>

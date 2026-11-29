@@ -17,6 +17,7 @@
 .entity-contents {
   text-align: right !important;
   padding: 0 2em 0 2em;
+  font-size: 0.9em !important;
 }
 
 /* blurb */
@@ -133,7 +134,7 @@ body.quarto-dark .about-image {
 
     /* Learn More About Me follows the left-aligned blurb */
     #hero-heading .about-links.subtitle {
-      justify-content: flex-start !important;
+      justify-content: flex-end !important;
     }
 
     /* keep the map (now inside its figure) in the image's place */

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -5 64 64" role="img" aria-label="Praveen Kumar Singh">
+  <!-- Ridge & particle: a Himalayan ridge drawn as a cool-to-warm gradient (warming),
+       with a black carbon particle above the summit. -->
+  <defs>
+    <linearGradient id="ridge" x1="5" y1="0" x2="59" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2c6fb0"/><stop offset=".4" stop-color="#5f9ccf"/><stop offset=".55" stop-color="#e9a23b"/><stop offset=".78" stop-color="#e85a2c"/><stop offset="1" stop-color="#9d1820"/>
+    </linearGradient>
+  </defs>
+  <style>.soot{fill:#0B3C49}@media (prefers-color-scheme: dark){.soot{fill:#EDE7DA}}</style>
+  <path d="M5 50 L22 24 L31 36 L42 16 L59 50" fill="none" stroke="url(#ridge)" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="42" cy="4.6" r="4.3" class="soot"/>
+</svg>
