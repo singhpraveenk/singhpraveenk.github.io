@@ -223,7 +223,7 @@ cookieconsent.run({
 <meta property="og:locale" content="en_GB">
 <meta property="og:image:height" content="1120">
 <meta property="og:image:width" content="1440">
-<meta property="og:image:alt" content="Map of the Hindu Kush Himalaya coloured by temperature change from 1996–2025 in ERA5 reanalysis. Almost the whole region has warmed, by +1.3 °C on average; Satopanth Glacier +0.7 °C, Yala Glacier +1.4 °C, Everest Base Camp +1.2 °C.">
+<meta property="og:image:alt" content="Map of the Hindu Kush Himalaya coloured by temperature change from 1946–2025 in ERA5 reanalysis. Almost the whole region has warmed, by +2.0 °C on average; Satopanth Glacier +2.1 °C, Yala Glacier +2.4 °C, Everest Base Camp +2.4 °C.">
 <meta name="twitter:title" content="Black Carbon &amp; Himalayan Climate Scientist">
 <meta name="twitter:description" content="Praveen Kumar Singh, PhD, atmospheric scientist at LMD-IPSL, France, studying black carbon, air quality and climate in the Hindu Kush Himalaya and South Asia.">
 <meta name="twitter:image" content="https://singhpraveenk.github.io/images/hkh-warming/hkh-warming-home-light.png">
@@ -231,7 +231,7 @@ cookieconsent.run({
 <meta name="twitter:site" content="@singhpraveenk_">
 <meta name="twitter:image-height" content="1120">
 <meta name="twitter:image-width" content="1440">
-<meta name="twitter:image:alt" content="Map of the Hindu Kush Himalaya coloured by temperature change from 1996–2025 in ERA5 reanalysis. Almost the whole region has warmed, by +1.3 °C on average; Satopanth Glacier +0.7 °C, Yala Glacier +1.4 °C, Everest Base Camp +1.2 °C.">
+<meta name="twitter:image:alt" content="Map of the Hindu Kush Himalaya coloured by temperature change from 1946–2025 in ERA5 reanalysis. Almost the whole region has warmed, by +2.0 °C on average; Satopanth Glacier +2.1 °C, Yala Glacier +2.4 °C, Everest Base Camp +2.4 °C.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://singhpraveenk.github.io/">
 <!-- seo-postrender -->
@@ -514,7 +514,7 @@ cookieconsent.run({
 <p><a href="./about/index.html" class="about-links subtitle">Learn more about me →</a></p>
 </div></div>
     </div>
-    <img src="images/hkh-warming/hkh-warming-home-light.png" alt="Map of the Hindu Kush Himalaya coloured by temperature change from 1996–2025 in ERA5 reanalysis. Almost the whole region has warmed, by +1.3 °C on average; Satopanth Glacier +0.7 °C, Yala Glacier +1.4 °C, Everest Base Camp +1.2 °C." class="about-image
+    <img src="images/hkh-warming/hkh-warming-home-light.png" alt="Map of the Hindu Kush Himalaya coloured by temperature change from 1946–2025 in ERA5 reanalysis. Almost the whole region has warmed, by +2.0 °C on average; Satopanth Glacier +2.1 °C, Yala Glacier +2.4 °C, Everest Base Camp +2.4 °C." class="about-image
   rounded " style="width: 32em;">
   </div>
 </div>
@@ -525,23 +525,90 @@ cookieconsent.run({
 
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
-<!-- Home page: small caption under the warming map.
+<!-- Home page: warming map with a "Since 1946 / Last 30 years" switch and a
+     small caption comparing the two periods.
      Quarto's "solana" about template has no image caption, so this wraps the
-     map in a <figure> and adds one. Edit the sentence here when the map's
-     period changes (e.g. to 80 years). -->
+     map in a <figure>. The numbers are read from the summary files written by
+     _analysis/hkh_warming/hkh_warming_map.py, so they update when the maps
+     are regenerated; the text below is only a fallback. -->
+<style>
+  .hero-map-switch { display:flex; gap:.4rem; margin:.6rem 0 0; padding:0; }
+  .hero-map-switch button {
+    font: inherit; font-size: .78rem; line-height: 1.2; cursor: pointer;
+    padding: .3rem .75rem; border-radius: 999px;
+    border: 1px solid var(--bs-secondary-color); background: transparent; color: var(--bs-body-color);
+  }
+  .hero-map-switch button[aria-pressed="true"] { background: #A8325A; border-color: #A8325A; color: #fff; }
+  body.quarto-dark .hero-map-switch button[aria-pressed="true"] { background: #EFA3BC; border-color: #EFA3BC; color: #08171C; }
+  .hero-map-switch button:focus-visible { outline: 2px solid #A8325A; outline-offset: 2px; }
+  @media (max-width: 991.98px) { .hero-map-switch { justify-content: center; } }
+</style>
 <script>
 document.addEventListener("DOMContentLoaded", function () {
   var img = document.querySelector(".quarto-about-solana .about-image");
   if (!img || img.closest("figure")) return;
+
+  var SETS = {
+    long:   { dir: "images/hkh-warming/",      label: "Since 1946",    fallback: { start: 1946, end: 2025, hkh_change: 1.97, hkh_per_decade: 0.246 } },
+    recent: { dir: "images/hkh-warming-30yr/", label: "Last 30 years", fallback: { start: 1996, end: 2025, hkh_change: 1.32, hkh_per_decade: 0.441 } }
+  };
+  var period = "long";
+
   var fig = document.createElement("figure");
   fig.className = "hero-map";
   img.replaceWith(fig);
   fig.appendChild(img);
+
+  var sw = document.createElement("div");
+  sw.className = "hero-map-switch";
+  sw.setAttribute("role", "group");
+  sw.setAttribute("aria-label", "Period shown on the map");
+  Object.keys(SETS).forEach(function (k) {
+    var b = document.createElement("button");
+    b.type = "button"; b.dataset.period = k; b.textContent = SETS[k].label;
+    b.addEventListener("click", function () { period = k; update(); });
+    sw.appendChild(b);
+  });
+  fig.appendChild(sw);
+
   var cap = document.createElement("figcaption");
   cap.className = "hero-map-caption";
-  cap.innerHTML = 'The map shows how much each part of the region has warmed over the past three decades, ' +
-    'from ERA5 reanalysis (<a href="research/climate_modeling/index.html#warming-map">how the map was made</a>).';
   fig.appendChild(cap);
+
+  function c(v) { return (v >= 0 ? "+" : "−") + Math.abs(v).toFixed(1) + " °C"; }
+  function r(v) { return Math.abs(v).toFixed(2) + " °C"; }
+
+  function writeCaption() {
+    var L = SETS.long.data || SETS.long.fallback, R = SETS.recent.data || SETS.recent.fallback;
+    var ratio = R.hkh_per_decade / L.hkh_per_decade;
+    cap.innerHTML =
+      "Since " + L.start + " the region has warmed by " + c(L.hkh_change) + " (" + r(L.hkh_per_decade) + " per decade). " +
+      "Over the last 30 years alone it warmed by " + c(R.hkh_change) + " (" + r(R.hkh_per_decade) + " per decade), " +
+      "about " + ratio.toFixed(1) + " times as fast. Both maps use the same colour scale; ERA5 reanalysis " +
+      '(<a href="research/climate_modeling/index.html#warming-map">how the maps were made</a>).';
+  }
+
+  function update() {
+    var dark = document.body.classList.contains("quarto-dark");
+    var s = SETS[period];
+    var src = s.dir + "hkh-warming-home-" + (dark ? "dark" : "light") + ".png";
+    if (img.getAttribute("src") !== src) img.setAttribute("src", src);
+    var d = s.data || s.fallback;
+    img.alt = "Map of the Hindu Kush Himalaya coloured by temperature change from " + d.start + "–" + d.end +
+      " in ERA5 reanalysis; region average " + c(d.hkh_change) + ".";
+    sw.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.period === period)); });
+  }
+
+  writeCaption();
+  update();
+  new MutationObserver(update).observe(document.body, { attributes: true, attributeFilter: ["class"] });
+
+  Object.keys(SETS).forEach(function (k) {
+    fetch(SETS[k].dir + "hkh-warming-summary.json")
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (j) { if (j) { SETS[k].data = j; writeCaption(); update(); } })
+      .catch(function () {});
+  });
 });
 </script>
 <script id="quarto-html-after-body" type="application/javascript">

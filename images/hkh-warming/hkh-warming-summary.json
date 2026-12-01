@@ -1,0 +1,49 @@
+{
+  "source": "t.nc",
+  "start": 1946,
+  "end": 2025,
+  "n_years": 80,
+  "hkh_change": 1.97,
+  "hkh_per_decade": 0.246,
+  "share_warming": 0.998,
+  "share_significant": 0.968,
+  "p5_p50_p95": [
+    0.83,
+    1.92,
+    3.16
+  ],
+  "sites": {
+    "Everest Base Camp": {
+      "lat": 27.988,
+      "lon": 86.851,
+      "grid_lat": 28.0,
+      "grid_lon": 86.75,
+      "change": 2.42,
+      "p_value": 5.801859904497568e-15
+    },
+    "Yala Glacier": {
+      "lat": 28.233,
+      "lon": 85.617,
+      "grid_lat": 28.25,
+      "grid_lon": 85.5,
+      "change": 2.38,
+      "p_value": 3.12872578993969e-20
+    },
+    "Satopanth Glacier": {
+      "lat": 30.75,
+      "lon": 79.35,
+      "grid_lat": 30.75,
+      "grid_lon": 79.25,
+      "change": 2.12,
+      "p_value": 6.307830661399391e-13
+    },
+    "Kathmandu": {
+      "lat": 27.717,
+      "lon": 85.324,
+      "grid_lat": 27.75,
+      "grid_lon": 85.25,
+      "change": 1.5,
+      "p_value": 2.941534592713962e-17
+    }
+  }
+}

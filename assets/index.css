@@ -61,10 +61,7 @@
   justify-content: flex-end !important;
 }
 
-/* home map: dark-mode version (the page swaps it in when the colour scheme is dark) */
-body.quarto-dark .about-image {
-  content: url("../images/hkh-warming/hkh-warming-home-dark.png");
-}
+/* home map: light/dark and period switching is done by includes/home-map-caption.html */
 
 /* the map has no frame of its own, so no rounded corners or upward shift */
 .about-image {
