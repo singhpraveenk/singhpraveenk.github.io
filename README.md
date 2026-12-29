@@ -9,3 +9,5 @@ new address, so old links in papers, slides and emails keep working:
 this address.
 
 The website's source code is kept in a separate private repository.
+
+<img width="3453" height="4157" alt="praveenksingh in_" src="https://github.com/user-attachments/assets/b9d1eabd-7a67-4985-b6fb-02617f48c364" />
